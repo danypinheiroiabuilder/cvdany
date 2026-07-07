@@ -316,18 +316,7 @@ function renderHero() {
   }).join('');
 
   document.getElementById('hero-actions').innerHTML =
-    '<a href="#contato" class="btn-primary">' + icons.chat + ' Vamos conversar</a>' +
-    '<div class="cv-download">' +
-    '<button type="button" class="btn-secondary cv-download__btn" id="btn-download-cv">' + icons.download + ' Baixar CV</button>' +
-    '<button type="button" class="btn-secondary cv-download__toggle" id="cv-download-toggle" aria-label="Escolher versão do CV" aria-haspopup="true" aria-expanded="false">' + icons.chevronDown + '</button>' +
-    '<ul class="cv-download__menu" id="cv-download-menu" role="menu" hidden>' +
-    cvData.cvOpcoes.map(function (o) {
-      return '<li role="none"><button type="button" class="cv-download__option" data-cv-id="' + o.id + '" role="menuitem">' +
-        '<span class="cv-download__option-label">' + o.label + '</span>' +
-        '<span class="cv-download__option-desc">' + o.descricao + '</span>' +
-        '</button></li>';
-    }).join('') +
-    '</ul></div>';
+    '<a href="#contato" class="btn-primary">' + icons.chat + ' Vamos conversar</a>';
 
   const initials = cvData.nome.split(' ').map(function (n) { return n[0]; }).slice(0, 3).join('').toUpperCase();
   document.getElementById('nav-logo').textContent = initials;
@@ -616,9 +605,9 @@ function renderContato() {
   document.getElementById('contato-intro').textContent = cvData.contatoIntro;
   const c = cvData.contato;
   const cards = [
-    { href: c.linkedin, icon: icons.linkedin, title: 'LinkedIn', sub: 'linkedin.com/in/danielycpinheiro-dados', external: true },
+    { href: c.linkedin, icon: icons.linkedin, title: 'LinkedIn', sub: 'Clique para abrir', external: true },
     { href: c.whatsapp, icon: icons.whatsapp, title: 'WhatsApp', sub: 'Clique para abrir conversa', external: true },
-    { href: 'mailto:' + c.email, icon: icons.email, title: 'E-mail', sub: c.email, external: false },
+    { href: 'mailto:' + c.email, icon: icons.email, title: 'E-mail', sub: 'Clique para enviar mensagem', external: false },
   ];
   document.getElementById('contact-cards').innerHTML = cards.map(function (card) {
     return '<a href="' + card.href + '" class="contact-card"' +
