@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Daniely Cristiny Pinheiro — Analista de Dados, Power BI, Excel Avançado, Controles Internos, Governança. Análise rigorosa e automação inteligente.">
+  <title>Daniely Cristiny Pinheiro — Analista de Dados · BI · Controles Internos</title>
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Daniely Cristiny Pinheiro — Analista de Dados · BI · Controles Internos">
+  <meta property="og:description" content="Portfólio profissional de Daniely Cristiny Pinheiro — análise de dados, BI e controles internos que transformam complexidade em clareza e decisões em resultado.">
+  <meta property="og:url" id="og-url" content="">
+  <meta property="og:image" id="og-image" content="">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daniely Cristiny Pinheiro — Analista de Dados · BI · Controles Internos">
+  <meta name="twitter:description" content="Portfólio profissional de Daniely Cristiny Pinheiro — análise de dados, BI e controles internos.">
+  <meta name="twitter:image" id="twitter-image" content="">
+  <link rel="canonical" id="canonical-url" href="">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
+
+  <header class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#hero" class="navbar__logo" id="nav-logo">DCP</a>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="navbar__nav" id="nav-menu">
+        <a href="#hero" class="navbar__link active" data-section="hero">Início</a>
+        <a href="#sobre" class="navbar__link" data-section="sobre">Sobre</a>
+        <a href="#experiencia" class="navbar__link" data-section="experiencia">Experiência</a>
+        <a href="#formacao" class="navbar__link" data-section="formacao">Formação</a>
+        <a href="#habilidades" class="navbar__link" data-section="habilidades">Habilidades</a>
+        <a href="#projetos" class="navbar__link" data-section="projetos">Projetos</a>
+        <a href="#contato" class="navbar__link" data-section="contato">Contato</a>
+      </nav>
+      <button class="navbar__theme" id="theme-toggle" aria-label="Alternar tema">
+        <span class="theme-icon theme-icon--moon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="hero">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__bg"></div>
+      <div class="hero__container">
+        <div class="hero__photo-wrapper" id="hero-photo-wrapper">
+          <div class="hero__photo-ring">
+            <img src="images/fotodany.png" alt="Daniely Cristiny Pinheiro" class="hero__photo" id="hero-photo">
+          </div>
+          <a href="#contato" class="hero__badge" aria-label="Ir para contato">Insights · Controles · Resultados</a>
+        </div>
+        <div class="hero__content">
+          <p class="hero__greeting">Olá, eu sou</p>
+          <h1 class="hero__name" id="hero-name"></h1>
+          <p class="hero__role" id="hero-role"></p>
+          <p class="hero__availability" id="hero-availability"></p>
+          <div class="hero__stats" id="hero-stats"></div>
+          <p class="hero__tagline" aria-live="polite">
+            <span id="typewriter"></span>
+            <span class="typewriter-cursor" aria-hidden="true">|</span>
+          </p>
+          <div class="hero__actions" id="hero-actions"></div>
+          <div class="hero__contacts" id="hero-contacts"></div>
+        </div>
+      </div>
+      <a href="#sobre" class="hero__scroll" aria-label="Rolar para sobre">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section section--alt" id="sobre">
+      <div class="section__container">
+        <span class="section__label reveal">Sobre</span>
+        <h2 class="section__title reveal">Sobre Mim</h2>
+        <div id="sobre-content" class="sobre__content"></div>
+      </div>
+    </section>
+
+    <section class="workflow" id="como-trabalho">
+      <div class="section__container">
+        <span class="section__label reveal">Método</span>
+        <h2 class="section__title reveal">Como eu trabalho</h2>
+        <p class="section__subtitle reveal" id="workflow-subtitle"></p>
+        <div class="workflow__steps" id="workflow-steps"></div>
+      </div>
+    </section>
+
+    <section class="section" id="experiencia">
+      <div class="section__container">
+        <span class="section__label reveal">Trajetória</span>
+        <h2 class="section__title reveal">Experiência Profissional</h2>
+        <p class="section__subtitle reveal">Mais de 10 anos unindo rigor financeiro, BI e controles internos</p>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="formacao">
+      <div class="section__container">
+        <span class="section__label reveal">Base</span>
+        <h2 class="section__title reveal">Formação</h2>
+        <p class="section__subtitle reveal">Formação acadêmica, especializações e certificações</p>
+        <div class="education-grid" id="education-grid"></div>
+        <div class="certifications reveal" id="certifications"></div>
+      </div>
+    </section>
+
+    <section class="section" id="habilidades">
+      <div class="section__container">
+        <span class="section__label reveal">Competências</span>
+        <h2 class="section__title reveal">Habilidades</h2>
+        <p class="section__subtitle reveal">Aplicadas em projetos reais — da análise exploratória à sala de diretoria</p>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="projetos">
+      <div class="section__container">
+        <span class="section__label reveal">Portfólio</span>
+        <h2 class="section__title reveal">Projetos em Destaque</h2>
+        <p class="section__subtitle reveal">Uma seleção dos trabalhos que melhor representam minha atuação</p>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="section__container">
+        <div class="contact-grid">
+          <div class="contact-text reveal">
+            <span class="section__label">Contato</span>
+            <h2 class="section__title">Vamos conversar?</h2>
+            <p id="contato-intro"></p>
+            <p class="contact-note">Tempo médio de resposta: até 24h</p>
+          </div>
+          <div class="contact-cards reveal" id="contact-cards"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <p class="footer__text" id="footer-text"></p>
+      <div class="footer__links" id="footer-links"></div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Voltar ao topo">↑</button>
+
+  <div class="gallery" id="gallery" role="dialog" aria-modal="true" aria-labelledby="gallery-title" hidden>
+    <div class="gallery__backdrop" aria-hidden="true"></div>
+    <div class="gallery__dialog">
+      <button type="button" class="gallery__close" aria-label="Fechar galeria"></button>
+      <h3 class="gallery__title" id="gallery-title"></h3>
+      <div class="gallery__stage">
+        <button type="button" class="gallery__nav gallery__nav--prev" aria-label="Imagem anterior"></button>
+        <div class="gallery__image-wrap">
+          <img class="gallery__image" id="gallery-image" src="" alt="">
+        </div>
+        <button type="button" class="gallery__nav gallery__nav--next" aria-label="Próxima imagem"></button>
+      </div>
+      <p class="gallery__counter" id="gallery-counter"></p>
+      <div class="gallery__thumbs" id="gallery-thumbs"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
